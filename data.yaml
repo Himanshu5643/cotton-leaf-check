@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 6
+names: ['blight', 'curl', 'grey mildew', 'healthy', 'leaf spot', 'wilt']
+
+roboflow:
+  workspace: himanshus-workspace-snhjo
+  project: cotton-disease-detection-xevxs-yruf4
+  version: 1
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/himanshus-workspace-snhjo/cotton-disease-detection-xevxs-yruf4/dataset/1

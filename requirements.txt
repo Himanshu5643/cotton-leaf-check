@@ -1,0 +1,8 @@
+flask>=3.0
+ultralytics>=8.3
+opencv-python-headless>=4.9
+pillow>=10.0
+requests>=2.31
+numpy>=1.26
+waitress>=3.0
+onnx>=1.12,<=1.19.1

@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1f7a3d">
+<meta name="description" content="कपास के पत्ते की फोटो खींचें और बीमारी की जाँच करें। हिंदी आवाज़ के साथ, फोन पर चलता है। · Check a cotton leaf for disease from a photo.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Cotton Leaf Check">
+<meta property="og:title" content="कपास पत्ती जाँच · Cotton Leaf Check">
+<meta property="og:description" content="कपास के पत्ते की फोटो खींचें और बीमारी की जाँच करें। फोन पर चलता है, हिंदी आवाज़ के साथ।">
+<meta property="og:url" content="{{ site_url }}">
+<meta property="og:image" content="{{ site_url }}static/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<title>Cotton Leaf Check</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="static/icons/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="static/icons/apple-touch-icon.png">
+<link rel="stylesheet" href="static/style.css?v={{ v }}">
+</head>
+<body>
+<div class="app">
+  <header class="top">
+    <div class="brand">
+      <div class="logo" aria-hidden="true">🌿</div>
+      <div><h1 id="h-title">Cotton Leaf Check</h1><p id="h-tag"></p></div>
+    </div>
+    <div class="bar2">
+      <div class="langs" id="langs" role="group" aria-label="Language"></div>
+      <span class="pill" id="netpill"></span>
+    </div>
+  </header>
+
+  <main id="screen"></main>
+  <div class="foot" id="foot"></div>
+</div>
+
+<input id="in-cam" type="file" accept="image/*" capture="environment" hidden>
+<input id="in-pick" type="file" accept="image/*" hidden>
+<dialog id="cam-dlg" aria-label="Camera">
+  <video id="cam-video" autoplay playsinline muted></video>
+  <div class="row">
+    <button class="btn primary" id="cam-shot" type="button"></button>
+    <button class="btn ghost" id="cam-cancel" type="button"></button>
+  </div>
+</dialog>
+<noscript>This app needs JavaScript.</noscript>
+
+<script src="static/config.js?v={{ v }}"></script>
+<script src="static/i18n.js?v={{ v }}"></script>
+<script src="static/detect.js?v={{ v }}"></script>
+<script src="static/geo.js?v={{ v }}"></script>
+<script src="static/app.js?v={{ v }}"></script>
+</body>
+</html>
